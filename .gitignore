@@ -1,0 +1,25 @@
+# Frontend
+tiny-tots-assess-main/node_modules/
+tiny-tots-assess-main/dist/
+
+# Python
+backend/venv/
+backend/.venv/
+backend/__pycache__/
+backend/**/*.pyc
+
+# Environment variables / secrets
+.env
+.env.*
+!.env.example
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
